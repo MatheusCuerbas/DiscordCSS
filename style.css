@@ -1,0 +1,222 @@
+/* ---------- Base ---------- */
+:root {
+  --principal: #2f77b3;
+  --destaque: #a96dcc;
+  --escuro: #09024b;
+  --claro: #fdfaf4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--escuro);
+  background: var(--claro);
+}
+
+.container {
+  width: min(1100px, 100% - 32px);
+  margin: 0 auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Topo ---------- */
+.topo {
+  background: var(--principal);
+  color: #fffefe;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px 0;
+}
+
+.marca {
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.menu ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.destaque {
+  text-align: center;
+  padding: 80px 0 100px;
+}
+
+.destaque h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.destaque p {
+  max-width: 620px;
+  margin: 0 auto 32px;
+  font-size: 1.1rem;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.botao {
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+.botao:hover {
+  transform: translateY(-3px);
+}
+
+.botao-claro {
+  background: #fff;
+  color: var(--escuro);
+}
+
+.botao-escuro {
+  background: var(--escuro);
+  color: #fff;
+}
+
+/* ---------- Blocos ---------- */
+.bloco {
+  padding: 72px 0;
+}
+
+.alternado {
+  background: #fff;
+}
+
+.linha {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+}
+
+.invertida {
+  flex-direction: row-reverse;
+}
+
+.ilustracao {
+  flex: 1.2;
+  width: 100%;
+  min-width: 0;
+  height: auto;
+}
+
+.texto {
+  flex: 1;
+}
+
+h2 {
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+/* ---------- Seção final ---------- */
+.final {
+  text-align: center;
+  padding: 72px 0;
+  background: #dff1ec;
+}
+
+.chamada {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 40px;
+  padding: 16px;
+  background: var(--escuro);
+  border-radius: 20px;
+}
+
+.pessoa {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+}
+
+.pessoa span {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.p1 { background: var(--destaque); }
+.p2 { background: #63faed; }
+.p3 { background: #86f590; }
+.p4 { background: var(--principal); }
+
+footer {
+  text-align: center;
+  padding: 32px 16px;
+  background: var(--escuro);
+  color: #fff;
+}
+
+/* ---------- Celular e tablet ---------- */
+@media (max-width: 768px) {
+  .menu {
+    justify-content: center;
+  }
+
+  .destaque {
+    padding: 48px 0 64px;
+  }
+
+  .botoes {
+    flex-direction: column;
+  }
+
+  .bloco {
+    padding: 48px 0;
+  }
+
+  .linha,
+  .invertida {
+    flex-direction: column;
+    gap: 28px;
+    text-align: center;
+  }
+
+  .chamada {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
